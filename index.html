@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oxímetros de Pulso México</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<nav>
+    <a href="#" class="logo">OXÍMETROS DE PULSO</a>
+    <ul class="nav-links">
+        <li><a href="#que-es">¿Qué es?</a></li>
+        <li><a href="#objetivo">Objetivo</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+    </ul>
+    <div class="cart-icon" onclick="toggleCheckout()">
+        <i class="fas fa-file-invoice"></i> Cotización (<span id="cart-count">0</span>)
+    </div>
+</nav>
+
+<header class="hero">
+    <div>
+        <h1>Precisión clínica en cada latido.</h1>
+        <p>Importación directa de tecnología líder para instituciones médicas y monitoreo personal en México.</p>
+    </div>
+    <div>
+        <img src="oximetro-heroi.jpg" alt="Hero" class="seccion-img">
+    </div>
+</header>
+
+<div class="intro-grid" id="objetivo">
+    <div class="intro-box">
+        <h3>Objetivo</h3>
+        <p>Facilitar el acceso a dispositivos de alta calidad para un control preciso de la saturación de oxígeno arterial.</p>
+    </div>
+    <div class="intro-box">
+        <h3>Justificación</h3>
+        <p>Garantizamos mediciones confiables incluso en condiciones críticas, reduciendo riesgos en el diagnóstico respiratorio.</p>
+    </div>
+</div>
+
+<section id="que-es">
+    <div class="inner two-col">
+        <div>
+            <div class="label">Información</div>
+            <h2>¿Qué es un Oxímetro?</h2>
+            <p>Es un instrumento médico no invasivo esencial para medir la saturación de oxígeno (SpO₂) y el pulso de forma inmediata.</p>
+        </div>
+        <div>
+            <img src="uso-oximetro.jpg" alt="Uso" class="seccion-img">
+        </div>
+    </div>
+</section>
+
+<section id="catalogo">
+    <div class="inner">
+        <h2>Catálogo de Equipos</h2>
+        <div class="modelos-grid">
+            
+            <div class="modelo-card">
+                <div class="modelo-img-container"><img src="radical-7.jpg" alt="Radical-7"></div>
+                <div class="modelo-body">
+                    <div>
+                        <h3>Radical-7</h3>
+                        <div class="modelo-price">Est. $45,000 - $110,000 MXN</div>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Radical-7', 'Gama Alta')">Solicitar Cotización</button>
+                </div>
+            </div>
+
+            <div class="modelo-card">
+                <div class="modelo-img-container"><img src="rad-g.jpg" alt="Rad-G"></div>
+                <div class="modelo-body">
+                    <div>
+                        <h3>Rad-G</h3>
+                        <div class="modelo-price">Est. $18,000 - $35,000 MXN</div>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('Rad-G', 'Gama Media')">Solicitar Cotización</button>
+                </div>
+            </div>
+
+            <div class="modelo-card">
+                <div class="modelo-img-container"><img src="mightysat.jpg" alt="MightySat"></div>
+                <div class="modelo-body">
+                    <div>
+                        <h3>MightySat</h3>
+                        <div class="modelo-price">Est. $6,500 - $12,000 MXN</div>
+                    </div>
+                    <button class="btn-buy" onclick="addToCart('MightySat', 'Gama Personal')">Solicitar Cotización</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="checkout-section">
+            <h2 style="text-align: center;">Consulta Técnica</h2>
+            <div id="cart-items" style="margin: 20px 0; background: #f8fafc; padding: 15px; border-radius: 10px;"></div>
+            <form id="purchase-form">
+                <input type="text" class="form-input" placeholder="Nombre o Institución" required>
+                <textarea class="form-input" placeholder="Escriba su consulta médica o motivo de interés" required style="height: 100px; resize: none;"></textarea>
+                <button type="submit" class="btn-buy" style="width: 100%;">Enviar Solicitud</button>
+                <button type="button" onclick="toggleCheckout()" style="width: 100%; background: none; border: none; margin-top: 10px; cursor: pointer; color: #94a3b8;">Cerrar</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>OXÍMETROS MÉXICO</h4>
+            <p>Especialistas en importación y distribución de tecnología médica avanzada para el monitoreo respiratorio.</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/share/1AxYPKKyxL/" class="social-icon" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/oximetros_pulso?igsh=MXdsaXJ2Mm1uMmJneA==" class="social-icon" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@oximetros.de.pulso?_r=1&_t=ZS-95b5yAqimTY" class="social-icon" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="footer-section">
+            <h4>NAVEGACIÓN</h4>
+            <p><a href="#que-es" style="color: rgba(255,255,255,0.6); text-decoration: none;">¿Qué es?</a></p>
+            <p><a href="#catalogo" style="color: rgba(255,255,255,0.6); text-decoration: none;">Modelos</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>CONTACTO</h4>
+            <p>Ciudad de México</p>
+            <p>Atención: Lun - Vie / 9am - 6pm</p>
+        </div>
+    </div>
+    <div class="copyright">
+        &copy; 2026 Oxímetros de Pulso México. Basado en tecnología Masimo Corporation.
+    </div>
+</footer>
+
+<script>
+    let cart = [];
+    function addToCart(product, range) {
+        if (!cart.some(i => i.product === product)) {
+            cart.push({product, range});
+            updateUI();
+        }
+        document.getElementById('checkout-section').style.display = 'block';
+        window.location.href = "#checkout-section";
+    }
+    function updateUI() {
+        document.getElementById('cart-count').innerText = cart.length;
+        document.getElementById('cart-items').innerHTML = cart.map(i => `<div style="display:flex; justify-content:space-between; margin-bottom:5px;"><span><b>${i.product}</b></span> <span>${i.range}</span></div>`).join('');
+    }
+    function toggleCheckout() {
+        let s = document.getElementById('checkout-section');
+        s.style.display = (s.style.display === 'block') ? 'none' : 'block';
+    }
+    document.getElementById('purchase-form').onsubmit = (e) => {
+        e.preventDefault();
+        alert("Solicitud enviada correctamente.");
+        cart = []; updateUI(); toggleCheckout();
+    };
+</script>
+
+</body>
+</html>
